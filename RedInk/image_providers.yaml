@@ -1,0 +1,18 @@
+active_provider: gemini
+providers:
+  gemini:
+    api_key: AIzaxxxxxxxxxxxxxxxxxxxxxxxxx
+    high_concurrency: false
+    model: gemini-3-pro-image-preview
+    type: google_genai
+  openai_image:
+    api_key: sk-xxxxxxxxxxxxxxxxxxxx
+    base_url: https://your-api-endpoint.com
+    high_concurrency: false
+    model: dall-e-3
+    type: image_api
+  vertex:
+    api_key: your-vertex-api-key
+    high_concurrency: true
+    model: gemini-3-pro-image-preview
+    type: google_genai
